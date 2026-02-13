@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>Happy Valentine</title>
+<link rel="stylesheet" href="medo.css">
+</head>
+<body>
+
+<!-- الصفحة 1 -->
+<div class="page active" id="page1">
+    <h1>Happy Valentine ❤️</h1>
+    <p>كل سنة وانتي أجمل حاجة في حياتي</p>
+    <button onclick="goToPage2()">اضغطي هنا</button>
+</div>
+
+<!-- الصفحة 2: باسورد -->
+<div class="page" id="page2">
+    <h1>Enter the secret word 💌</h1>
+    <input type="password" id="password" placeholder="Secret word">
+    <br>
+    <button onclick="checkPassword()">Open</button>
+    <p id="error" style="color:yellow;"></p>
+</div>
+
+<!-- الصفحة 3: رسالة رومانسية -->
+<div class="page" id="page3">
+    <h1>For You ❤️</h1>
+    <p>
+        You are the most beautiful part of my life.<br>
+        Every moment with you feels like a dream I never want to wake up from.<br>
+        Your smile lights up my darkest days,<br>
+        and your voice is my favorite sound in the world.<br><br>
+        I don’t just love you…<br>
+        I love the way you laugh,<br>
+        the way you care,<br>
+        and the way you make everything better just by being there.<br><br>
+        If I had one wish,<br>
+        it would be to spend every Valentine with you,<br>
+        today, tomorrow, and forever.<br><br>
+        You are my heart, my happiness, and my forever love.
+    </p>
+    <button onclick="goToPage4()">Next</button>
+</div>
+
+<!-- الصفحة 4: سؤال Valentine -->
+<div class="page" id="page4">
+    <h1>Can you be my valentine? 💖</h1>
+    <button onclick="yesClicked()">Yes</button>
+    <button id="noBtn">No</button>
+</div>
+
+<!-- الصفحة 5: رسالة نهائية -->
+<div class="page" id="page5">
+    <h1>I love you ❤️</h1>
+    <p>I love you and I hope you will always stay with me.</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
